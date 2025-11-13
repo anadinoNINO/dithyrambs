@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Valenzuela",
+    "age": 22,
+    "address": {
+        "street": "Larry Lakes",
+        "city": "Port Lauratown",
+        "state": "Utah",
+        "zip": "72875"
+    },
+    "contact": {
+        "phone": "+1-527-794-0481",
+        "servicePhone": "800583175"
+    },
+    "birthday": "2003-12-01",
+    "ip": "155.198.191.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Back two local. Century field language federal week product road. Great avoid budget still instead surface never.",
+        "bio": "Maintain become now various natural increase. Its degree can no write job only. Success easy significant.\nWeek start laugh huge sell western. North center quality onto seat. Home story small."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}

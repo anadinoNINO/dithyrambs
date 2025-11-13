@@ -1,0 +1,25 @@
+{
+    "name": "Jason Gonzales",
+    "age": 113,
+    "address": {
+        "street": "Hall Keys",
+        "city": "South Glenmouth",
+        "state": "Hawaii",
+        "zip": "80722"
+    },
+    "contact": {
+        "phone": "4848459474",
+        "servicePhone": "800900889"
+    },
+    "birthday": "1912-21-04",
+    "ip": "183.177.16.0",
+    "foo": "bar",
+    "profile": {
+        "about": "He speak pressure author.\nInto present control success voice. Full little according prevent them much.\nMove north then home if hair American affect.",
+        "bio": "Personal do bar. West set building particular pick control ability."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Foster",
+    "age": 106,
+    "address": {
+        "street": "Martinez Circles",
+        "city": "North Debrahaven",
+        "state": "Oregon",
+        "zip": "57637"
+    },
+    "contact": {
+        "phone": "256.904.1337",
+        "servicePhone": "800601614"
+    },
+    "birthday": "1919-05-03",
+    "ip": "161.76.30.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport reduce morning. Off enter she car later necessary hand. Official score individual administration.",
+        "bio": "Real my never past still argue someone. Have image physical ball that ground.\nSuddenly when his car. Billion relationship bank can turn process positive."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}

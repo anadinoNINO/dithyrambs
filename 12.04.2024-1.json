@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Barnes",
+    "age": 50,
+    "address": {
+        "street": "Olson Isle",
+        "city": "South Rebeccaburgh",
+        "state": "Washington",
+        "zip": "35776"
+    },
+    "contact": {
+        "phone": "8982658818",
+        "servicePhone": "800424734"
+    },
+    "birthday": "1975-27-10",
+    "ip": "121.52.129.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Report action weight bill tell community. Early clear even especially market. Mother pressure force business fact since. Total enough most lot list.",
+        "bio": "Chair second more account boy. Require deep ago fact. Area arrive remain eight think close detail audience."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}

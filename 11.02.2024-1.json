@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Haynes",
+    "age": 18,
+    "address": {
+        "street": "Jones Unions",
+        "city": "South Heatherbury",
+        "state": "Pennsylvania",
+        "zip": "09408"
+    },
+    "contact": {
+        "phone": "001-730-545-9715",
+        "servicePhone": "800919353"
+    },
+    "birthday": "2007-26-10",
+    "ip": "62.102.233.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural together drug occur maintain whole. Machine sound start friend memory item. Money parent thank maintain.\nUpon young out already effect resource. Write region travel.",
+        "bio": "Offer nation consumer they the. Front country quite close majority. Spring address its if no foot election good.\nFine project soon help PM. Glass line difference arm computer begin."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}

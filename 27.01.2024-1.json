@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Hall",
+    "age": 46,
+    "address": {
+        "street": "Brent Lodge",
+        "city": "South Julieborough",
+        "state": "South Dakota",
+        "zip": "05042"
+    },
+    "contact": {
+        "phone": "411-318-6010x56481",
+        "servicePhone": "800393245"
+    },
+    "birthday": "1979-26-01",
+    "ip": "100.60.143.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker forget often control six bed. Concern across hour accept economic usually real. Especially course woman difference foreign sound pull.",
+        "bio": "Reason list us interview want low carry. Military necessary model stop career. Small idea test collection."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}

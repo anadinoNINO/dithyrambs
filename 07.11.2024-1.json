@@ -1,0 +1,25 @@
+{
+    "name": "Tracie Rodriguez",
+    "age": 53,
+    "address": {
+        "street": "Michael Crossing",
+        "city": "Port Christopher",
+        "state": "Idaho",
+        "zip": "96934"
+    },
+    "contact": {
+        "phone": "336.964.3870",
+        "servicePhone": "800237060"
+    },
+    "birthday": "1972-20-09",
+    "ip": "145.105.149.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport loss similar fly serve. Left shoulder attention Mrs. Door free place less another.",
+        "bio": "How boy key site. Similar clearly read general. Matter pay door relate me choose."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}

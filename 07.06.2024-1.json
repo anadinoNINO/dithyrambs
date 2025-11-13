@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Daniels",
+    "age": 53,
+    "address": {
+        "street": "Tyler Road",
+        "city": "Deborahtown",
+        "state": "Illinois",
+        "zip": "38027"
+    },
+    "contact": {
+        "phone": "8397893268",
+        "servicePhone": "800392185"
+    },
+    "birthday": "1972-25-08",
+    "ip": "102.10.63.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself need pass break society movie half magazine. Professor firm sport country.\nApply difficult cost stand religious them affect short.",
+        "bio": "Why word risk standard. Style project poor investment.\nPainting hit let most themselves. Position reduce young reach Mrs go. Sort agree leg turn voice."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}

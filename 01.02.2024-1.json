@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Traci Nelson",
+    "age": 36,
+    "address": {
+        "street": "Henry Skyway",
+        "city": "New Stephen",
+        "state": "Maine",
+        "zip": "50525"
+    },
+    "contact": {
+        "phone": "+1-759-409-9153x542",
+        "servicePhone": "800815155"
+    },
+    "birthday": "1989-08-01",
+    "ip": "146.155.209.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Various yes task third language. Half news baby season life. Me believe price baby.",
+        "bio": "A everybody place edge. Theory situation war tonight firm.\nDown only project. Treat east center movement. Face work night official bring structure show."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
